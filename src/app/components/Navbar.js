@@ -21,7 +21,9 @@ export default function Navbar() {
             </li>
             <li>
               {/* PUNTO 4: agregar el acceso a la página About. */}
+              <Link href="/about">
               <span className='text-haze'>About</span>
+              </Link>
             </li>
           </ul>
         </nav>
